@@ -53,8 +53,24 @@ Test with the MCP inspector: `uv run mcp dev server.py`
 claude mcp add gmail-calendar --env GOOGLE_PRIVATE_DIR=C:\my-private -- uv run --directory C:\Users\User\AI-Course\L06 server.py
 ```
 
+## Prompts used (2026-11-24)
+
+1. What do I have in my calendar tomorrow?
+2. Write a Gmail draft to myself with the subject "L06 test" and add a calendar event for today, 4 hours from now, called "MCP works".
+3. Find a free hour tomorrow between 09:00 and 17:00 and add an event called "Study group" there.
+4. Show me my calendar for tomorrow
+5. Great. Now send the "L06 test" draft.
+6. Delete the "Study group" event.
+7. Initialize a git repository in this folder. Before the first commit, show me git status and confirm that no token.json, client_secret*.json or .env file will be committed. Then commit with the message "L06 gmail-calendar MCP server".
+8. Use name "Fridman" and email fridmangibton@gmail.com for this repo only. Then commit, and show me the output of git status and git log --oneline.
+9. Publish this repo to GitHub as a new PRIVATE repository named "L06" using the gh CLI, and push the master branch. If gh is not installed or not logged in, stop and tell me - don't install anything. After pushing, show me the repo URL and the list of files in the repo.
+10. Add https://github.com/fridmangibton-bot/L06.git as origin and push master.
+11. Act as my meeting coordinator. Find the latest meeting request in my email. Check my calendar for that time. If I am free, create the event and prepare a reply draft confirming it. If I am busy, do not create an event; prepare a reply draft that suggests two free times. Never send anything. Show me what you did, step by step.
+12. Create reflection.md with four empty sections ("What did we ask the agent?", "How did we check that the result is correct?", "Which tool did we leave out, and why?", "L05 vs L06: what changed?"). Also add to README.md the list of prompts we used today. Then commit.
+
 ## Files
 
 - `server.py` - tool definitions
 - `gmail_tools.py`, `calendar_tools.py` - API logic
 - `google_auth.py` - token loading and safe error messages
+- `reflection.md` - end-of-lesson reflection questions
